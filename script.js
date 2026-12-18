@@ -7,7 +7,7 @@
 
   document.documentElement.classList.add("js");
 
-  var WHATSAPP_NUMBER = "233553576121";
+  var WHATSAPP_NUMBER = "233246625602";
   var WHATSAPP_URL = "https://wa.me/" + WHATSAPP_NUMBER;
 
   var menuItems = Array.prototype.slice.call(document.querySelectorAll("[data-menu-item]"));
